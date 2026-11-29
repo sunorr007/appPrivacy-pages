@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FamilyGM Privacy Policy (Huawei AppGallery build)</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    max-width: 760px; margin: 0 auto; padding: 48px 20px 96px;
+    line-height: 1.75; color: #1a1a1a; background: #F7FBFE;
+  }
+  h1 { font-size: 26px; margin: 0 0 4px; color: #07344A; }
+  h2 { font-size: 18px; margin: 40px 0 12px; padding-top: 20px; border-top: 1px solid #E3EDF3; color: #07344A; }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  .meta { color: #5a6b75; font-size: 14px; margin: 0 0 32px; }
+  .lead { background: #D9F0FC; border-left: 4px solid #1E9FE0; padding: 14px 18px; border-radius: 8px; margin: 0 0 32px; }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  .tag { display: inline-block; background: #E3EDF3; color: #07344A; border-radius: 6px;
+         padding: 1px 8px; font-size: 13px; margin-right: 6px; }
+  a { color: #1E9FE0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #E3EDF3; color: #5a6b75; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { border: 1px solid #E3EDF3; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #E3EDF3; color: #07344A; font-weight: 600; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101418; color: #e6edf2; }
+    h1, h2 { color: #C8E9FA; }
+    .meta, footer { color: #9fb0bb; }
+    .lead { background: #0A4D6D; border-left-color: #4FC3F7; }
+    .tag { background: #1b242b; color: #C8E9FA; }
+    th, td { border-color: #2a333b; }
+    th { background: #1b242b; color: #C8E9FA; }
+  }
+</style>
+</head>
+<body>
+
+<h1>FamilyGM Privacy Policy</h1>
+<p class="meta">Applies to the Huawei AppGallery build · Effective date: November 29, 2026</p>
+
+<p class="lead">In one sentence: FamilyGM is a game emulator that runs entirely on your device. Your game files, saves and settings stay on your device. The only data that leaves it is what ad delivery needs. This build contains no in-app purchases, no Google ad SDK and no analytics service.</p>
+
+<h2>1. What we collect</h2>
+<ul>
+  <li><strong>Game files and saves</strong>: stored on your device only, never uploaded.</li>
+  <li><strong>Library records</strong>: file name, file location and last-played time, kept in a local database.</li>
+  <li><strong>Diagnostics</strong>: when the app crashes, the device model, Android version and stack trace are written to a local file. They are not sent anywhere automatically.</li>
+  <li><strong>Settings</strong>: screen orientation, on-screen pad layout and cheat switches, stored locally.</li>
+</ul>
+<p>We do not collect your name, email, phone number or any account information, and the app has no accounts. <strong>This build itself does not read ANDROID ID, does not read the accelerometer, and does not read the list of installed apps.</strong> The ad-related information listed below is read by third-party SDKs, see section 2.</p>
+
+<h2>2. Ads and third-party SDKs</h2>
+<p>Ads are served by two ad networks. To deliver and measure ads, attribute installs and prevent fraud, they read the following information:</p>
+
+<table>
+  <tr>
+    <th style="width:22%">SDK</th>
+    <th style="width:38%">Information read</th>
+    <th style="width:22%">Purpose</th>
+    <th style="width:18%">Privacy policy</th>
+  </tr>
+  <tr>
+    <td><span class="tag">Tencent</span>GDT (Youlianghui)<br>version 4.712.1582</td>
+    <td>ANDROID ID, OAID, accelerometer, installed app list, device model, OS version, network status</td>
+    <td>Ad delivery, install attribution, anti-fraud and frequency capping</td>
+    <td><a href="https://e.qq.com/dev/help_detail.html?cid=2005&amp;pid=5983" target="_blank" rel="noopener">GDT privacy policy</a></td>
+  </tr>
+  <tr>
+    <td><span class="tag">ByteDance</span>Pangle<br>version 7.8.1.5</td>
+    <td>ANDROID ID, OAID, device model, OS version, network status</td>
+    <td>Ad delivery, install attribution and frequency capping</td>
+    <td><a href="https://www.csjplatform.com/privacy/partner" target="_blank" rel="noopener">Pangle privacy policy</a></td>
+  </tr>
+</table>
+
+<p>Three items that are easy to mistake for the app's own collection:</p>
+<ul>
+  <li><strong>ANDROID ID</strong>: the GDT and Pangle SDKs read the device's ANDROID ID for ad attribution and anti-fraud. We do not read or store it ourselves, and this build performs no purchase verification that would need it.</li>
+  <li><strong>Accelerometer</strong>: read by the GDT SDK to judge device posture (for example, telling a deliberate tap from an accidental one while measuring ad interaction), which is standard ad anti-fraud. We do not read or store any sensor data.</li>
+  <li><strong>Installed app list</strong>: read by the GDT SDK through the system's package query capability (QUERY_ALL_PACKAGES) for ad attribution and anti-fraud, such as checking whether a given advertiser's app is already installed. We do not read that list and do not use it to profile your usage.</li>
+</ul>
+<p>Personalized ads are on by default. No ad SDK requests ads before you agree to this policy. You can reset or delete your advertising ID in Android Settings and turn off personalized ads there.</p>
+
+<h2>3. Analytics and crash reports</h2>
+<p>This build includes <strong>no analytics or crash reporting service</strong> and no Firebase SDK. Crash diagnostics stay in a local file and are never uploaded automatically.</p>
+
+<h2>4. Purchases</h2>
+<p>This build <strong>offers no Premium, no subscription and no in-app purchase</strong>. It loads no payment SDK and performs no purchase-receipt verification.</p>
+
+<h2>5. Permissions</h2>
+<ul>
+  <li><strong>Network</strong>: loading cover images, requesting ads and checking for app updates in the app store.</li>
+  <li><strong>Storage / all files access</strong>: read only when you tap Scan device, to find <code>.nes</code> and <code>.zip</code> game files. Other file types are not scanned.</li>
+  <li><strong>Vibration</strong>: on-screen pad feedback.</li>
+  <li><strong>Query installed apps (QUERY_ALL_PACKAGES)</strong>: declared by the GDT SDK for the attribution and anti-fraud purposes in section 2; not used to see how you use your apps.</li>
+  <li><strong>Install packages (REQUEST_INSTALL_PACKAGES)</strong>: used only to hand a download-style ad's package to the system installer after you tap it. The app itself downloads and installs no game files.</li>
+</ul>
+<p>This build <strong>does not request location permission</strong>, and does not request phone state, contacts, SMS or photo permissions.</p>
+
+<h2>6. Where game files come from</h2>
+<p>FamilyGM does not operate a game content server. The Huawei AppGallery build <strong>offers no online game list or download entry</strong> and shows only the files you import yourself. We encourage you to use game files you own or are otherwise licensed to use.</p>
+
+<h2>7. Retention and deletion</h2>
+<ul>
+  <li>Uninstalling the app deletes all library records, saves and settings on the device.</li>
+  <li>Advertising identifiers are managed by Android and by each ad platform; you can reset or delete them in system settings, or use the privacy controls those platforms provide.</li>
+  <li>Android auto backup is enabled, so the system may back up app data to your own account. We cannot access that backup.</li>
+</ul>
+
+<h2>8. Children</h2>
+<p>FamilyGM is not directed to children under 13 and does not knowingly collect their personal information. If you believe we have collected a child's information without knowledge, contact us and we will delete it.</p>
+
+<h2>9. Changes</h2>
+<p>We may update this policy. The new version will be published on this page and in the app under About - Privacy policy, and the effective date above will be updated.</p>
+
+<h2>10. Contact</h2>
+<p>Beijing Fenghong Technology Co., Ltd.<br>
+Email: <a href="mailto:support@fenghongtech.cn">support@fenghongtech.cn</a></p>
+
+<footer>
+  © 2026 Beijing Fenghong Technology Co., Ltd. · <a href="index.html">Language / 语言</a> · <a href="../privacy-en.html">General channel policy</a>
+</footer>
+
+</body>
+</html>

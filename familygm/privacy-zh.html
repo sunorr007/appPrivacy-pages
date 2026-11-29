@@ -22,19 +22,24 @@
          padding: 1px 8px; font-size: 13px; margin-right: 6px; }
   a { color: #1E9FE0; }
   footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #E3EDF3; color: #5a6b75; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { border: 1px solid #E3EDF3; padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #E3EDF3; color: #07344A; font-weight: 600; }
   @media (prefers-color-scheme: dark) {
     body { background: #101418; color: #e6edf2; }
     h1, h2 { color: #C8E9FA; }
     .meta, footer { color: #9fb0bb; }
     .lead { background: #0A4D6D; border-left-color: #4FC3F7; }
     .tag { background: #1b242b; color: #C8E9FA; }
+    th, td { border-color: #2a333b; }
+    th { background: #1b242b; color: #C8E9FA; }
   }
 </style>
 </head>
 <body>
 
 <h1>FamilyGM 隐私政策</h1>
-<p class="meta">生效日期：2026 年 11 月 26 日</p>
+<p class="meta">生效日期：2026 年 11 月 29 日</p>
 
 <p class="lead">一句话概括：FamilyGM 是一款在本机运行的游戏模拟器，你的游戏文件、存档与设置都只保存在你的设备上。唯一离开设备的数据，是广告投放所需的标识与（仅 Google Play 版本的）匿名使用统计。</p>
 
@@ -45,37 +50,71 @@
   <li><strong>诊断信息</strong>：应用闪退时，设备型号、系统版本与调用栈会写入本机文件，不会自动发送到任何地方。</li>
   <li><strong>设置</strong>：屏幕方向、屏幕手柄布局、金手指开关、购买凭据，保存在本机。</li>
 </ul>
-<p>我们不收集你的姓名、邮箱、手机号或任何账号信息，本应用也没有账号体系。</p>
+<p>我们不收集你的姓名、邮箱、手机号或任何账号信息，本应用也没有账号体系。关于设备标识：<strong>我们自身不读取加速度传感器，也不读取已安装应用列表</strong>；ANDROID ID 只在提供付费内容的渠道用于购买校验（见第四节），广告 SDK 读取的信息见第二节。</p>
 
-<h2>二、广告</h2>
-<p>应用内广告由三家广告平台提供。为了投放与统计广告，它们可能读取<strong>广告标识符（GAID / OAID）、设备型号、系统版本与网络状态</strong>：</p>
+<h2>二、广告与第三方 SDK</h2>
+<p>应用内广告由三家广告平台提供（具体哪几家取决于你安装的渠道版本，见下表「适用版本」）。为投放与统计广告、进行广告归因与反作弊，它们会读取下列信息：</p>
+
+<table>
+  <tr>
+    <th style="width:20%">SDK</th>
+    <th style="width:36%">获取的信息</th>
+    <th style="width:24%">用途</th>
+    <th style="width:20%">适用版本 / 隐私政策</th>
+  </tr>
+  <tr>
+    <td><span class="tag">腾讯</span>优量汇（GDT）<br>版本 4.712.1582</td>
+    <td>ANDROID ID、OAID、加速度传感器、软件安装列表、设备型号、系统版本、网络状态</td>
+    <td>广告投放、广告归因、反作弊与频次控制</td>
+    <td>华为、小米、OPPO、Google Play 版<br><a href="https://e.qq.com/dev/help_detail.html?cid=2005&amp;pid=5983" target="_blank" rel="noopener">隐私政策</a></td>
+  </tr>
+  <tr>
+    <td><span class="tag">字节跳动</span>穿山甲（Pangle）<br>版本 7.8.1.5</td>
+    <td>ANDROID ID、OAID、设备型号、系统版本、网络状态</td>
+    <td>广告投放、广告归因与频次控制</td>
+    <td>华为、小米、OPPO、Google Play 版<br><a href="https://www.csjplatform.com/privacy/partner" target="_blank" rel="noopener">隐私政策</a></td>
+  </tr>
+  <tr>
+    <td><span class="tag">Google</span>Google AdMob<br>版本 25.5.0</td>
+    <td>广告标识符（GAID）、设备型号、系统版本、网络状态</td>
+    <td>广告投放与频次控制</td>
+    <td><strong>仅 Google Play 版、小米版与 OPPO 版</strong>（需要设备带 Google 移动服务）<br><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">隐私政策</a></td>
+  </tr>
+</table>
+
+<p>三个容易被误认为是"应用自己在采集"的信息，说明如下：</p>
 <ul>
-  <li><span class="tag">Google</span>Google AdMob — 广告投放与频次控制</li>
-  <li><span class="tag">腾讯</span>优量汇（GDT）— 广告投放与频次控制</li>
-  <li><span class="tag">字节跳动</span>穿山甲（Pangle）— 广告投放与频次控制</li>
+  <li><strong>ANDROID ID</strong>：优量汇与穿山甲 SDK 会读取设备的 ANDROID ID，用于广告归因与反作弊；此外，在提供付费内容的渠道，我们为校验购买凭据会读取该标识（见第四节）。我们不存储原始值。</li>
+  <li><strong>加速度传感器</strong>：由优量汇 SDK 读取，用于判定设备姿态（例如区分用户是否在主动操作、识别广告交互），属于广告反作弊的常规手段。我们不读取、不存储任何传感器数据。</li>
+  <li><strong>软件安装列表</strong>：由优量汇 SDK 通过系统的应用查询能力（QUERY_ALL_PACKAGES）读取，用于广告归因与反作弊，例如判断设备上是否已安装某个广告主应用。我们不读取该列表，也不用于分析你的使用习惯。</li>
 </ul>
-<p>个性化广告默认开启。在你同意本政策之前，广告 SDK 不会请求广告。你可以在 Android 系统设置中重置或删除广告标识符。</p>
+<p>个性化广告默认开启。在你同意本政策之前，广告 SDK 不会请求广告。你可以在 Android 系统设置中重置或删除广告标识符，也可以关闭个性化广告推荐。</p>
 
 <h2>三、统计与崩溃报告</h2>
 <p>通过 Google Play 分发的版本使用 Firebase 统计与崩溃报告（Google LLC），会记录启动、下载、试玩、购买等事件以及崩溃日志，用于改进产品。通过其他应用商店分发的版本<strong>不接入任何统计服务</strong>。</p>
 <p>统计与崩溃采集同样只在你同意本政策之后才开始。</p>
 
 <h2>四、购买</h2>
-<p>高级版（订阅或买断）由你使用的应用商店完成结算。我们<strong>不接触你的支付信息</strong>，也不收集姓名、邮箱或账号。购买凭据只保存在本机，用于在你的设备上解锁去广告权限。</p>
+<p>在提供高级版的渠道（如 Google Play、小米、OPPO），高级版（订阅或买断）由你使用的应用商店完成结算。我们<strong>不接触你的支付信息</strong>，也不收集姓名、邮箱或账号。购买凭据只保存在本机，用于在你的设备上解锁去广告权限。</p>
+<p>为了在换设备或重装后校验购买凭据，我们会读取设备的 <strong>ANDROID ID</strong>，加盐后做 SHA-256 哈希，只把这个不可逆的哈希值与购买凭据一起提交校验，不保留、不上传原始标识。该校验只在你同意本政策之后发生。</p>
+<p>华为应用市场等工具渠道的版本<strong>不提供高级版、订阅或任何内购</strong>，不会加载支付渠道 SDK，也不会进行上述购买校验。</p>
 
 <h2>五、权限说明</h2>
 <ul>
-  <li><strong>网络</strong>：下载游戏、封面图片与广告。</li>
+  <li><strong>网络</strong>：加载封面图片、请求广告，以及在应用市场检查更新。Google Play 版还可下载开放许可的精选游戏；华为版本<strong>不下载任何游戏文件</strong>。</li>
   <li><strong>存储 / 所有文件访问</strong>：只在你主动点击「全盘扫描」时读取，用来查找 <code>.nes</code> 与 <code>.zip</code> 游戏文件。不扫描其他类型的文件。</li>
   <li><strong>震动</strong>：屏幕手柄的按键反馈。</li>
+  <li><strong>查询已安装应用（QUERY_ALL_PACKAGES）</strong>：由优量汇 SDK 声明，用途同第二节的广告归因与反作弊，不用于读取你的应用使用情况。</li>
+  <li><strong>安装应用包（REQUEST_INSTALL_PACKAGES）</strong>：仅用于下载类广告在你主动点击后拉起安装流程。应用本身不下载、不安装游戏文件。</li>
 </ul>
+<p>本应用<strong>不申请定位权限</strong>，也不申请读取电话状态、通讯录、短信或相册的权限。</p>
 
 <h2>六、游戏文件来源</h2>
-<p>FamilyGM 自身不运营游戏内容服务器。应用内的「精选游戏」列表指向第三方公开发布的文件，你可以随时在「设置 - 游戏资源」中关闭这份列表。关闭后，应用只显示你自己添加的游戏。我们建议使用你拥有或有权使用的游戏文件。</p>
+<p>FamilyGM 自身不运营游戏内容服务器。Google Play 版内置的「精选游戏」列表指向第三方公开发布的开放许可文件，你可以随时在「设置 - 游戏资源」中关闭这份列表。华为应用市场版本<strong>不提供任何在线游戏列表或下载入口</strong>，只显示你自己导入的文件。我们建议使用你拥有或有权使用的游戏文件。</p>
 
 <h2>七、数据保留与删除</h2>
 <ul>
-  <li>卸载应用即删除本机保存的全部游戏库记录、存档、设置与购买凭据。</li>
+  <li>卸载应用即删除本机保存的全部游戏库记录、存档、设置与购买凭据（仅限提供高级版的渠道）。</li>
   <li>广告标识符由 Android 系统管理，可在系统设置中重置或删除。</li>
   <li>本应用开启了系统自动备份，备份内容由你和你的系统账号保管，我们无法访问。</li>
 </ul>
