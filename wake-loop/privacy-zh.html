@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wake Loop · 戏精闹钟 — 隐私政策</title>
+<title>戏精闹钟 · Wake Loop — 隐私政策</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -16,6 +16,8 @@
     a { color: #b8aefc; }
     .card { background: #1d1a28 !important; border-color: #2c2839 !important; }
     .meta { color: #9d97b3 !important; }
+    table { border-color: #2c2839 !important; }
+    th { background: #221f2f !important; }
   }
   h1 { font-size: 1.6rem; line-height: 1.3; margin: 0 0 .35rem; }
   h2 { font-size: 1.05rem; margin: 2.2rem 0 .6rem; }
@@ -26,121 +28,100 @@
   a { color: #5b4bd6; }
   code { font-size: .9em; }
   .lang { float: right; font-size: .875rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+  th, td { border: 1px solid #e6e2f0; padding: .55rem .6rem; text-align: left; vertical-align: top; }
+  th { background: #f1effa; font-weight: 600; }
 </style>
 </head>
 <body>
-<a class="lang" href="privacy-en.html">English</a>
-<h1>隐私政策 · Wake Loop（戏精闹钟）</h1>
-<p class="meta">最后更新：2026 年 11 月 25 日 · 适用于 Android 应用 <strong>Wake Loop</strong>（包名 <code>com.bjfhkj.wakeup</code>）</p>
+<a class="lang" href="global/privacy-zh.html">国际版</a>
+<h1>隐私政策 · 戏精闹钟（Wake Loop）</h1>
+<p class="meta">最后更新：2026 年 12 月 10 日 · 适用于中国大陆版 Android 应用 <strong>戏精闹钟</strong>（包名 <code>com.bjfhkj.wakeup</code>）</p>
 
 <div class="card">
-  <strong>概述。</strong> Wake Loop 是一款以本机处理为优先的闹钟应用：不设账号体系，无需注册，
-  我方不运营服务器。用户的闹钟、贴纸与起床记录仅保存在本机；相机画面仅在内存中处理，
-  不存储、不上传。唯一涉及的第三方为 Google 提供的广告与统计服务，且仅在本政策获得同意后启动。
+  <strong>概述。</strong> 戏精闹钟是一款以本机处理为优先的闹钟应用：不设账号体系，无需注册，
+  我们不运营用于接收你数据的服务器。闹钟、贴纸与起床记录只保存在你的手机本地；相机画面只在内存中处理，
+  不存储、不上传。应用包含广告，广告由第三方广告 SDK 提供。使用本应用即表示你已阅读并同意本政策。
 </div>
 
 <h2>1. 应用如何处理你的数据</h2>
-<p>以下处理全部发生在你的设备上。我们没有后端，因此不会收到你的任何数据。</p>
+<p>以下处理全部在你的设备上完成。</p>
 <ul>
   <li><strong>闹钟与排程</strong>——保存在手机本地数据库。</li>
   <li><strong>起床记录与统计</strong>——保存在本机，用于绘制连续天数、热力图与报告。</li>
   <li><strong>已登记贴纸</strong>——扫描到的码值存在本机，供下次响铃识别。</li>
   <li><strong>相机画面</strong>——仅用于在内存中识别贴纸或比对参考照片，识别完成即丢弃；不存储、不上传、不写入相册。</li>
-  <li><strong>运动与计步传感器</strong>——只在计步或摇一摇任务进行时读取，任务结束即停止；不写入 Google Fit 或任何健康平台。</li>
+  <li><strong>运动与计步传感器</strong>——只在计步或摇一摇任务进行时读取，任务结束即停止；不写入任何健康平台。</li>
   <li><strong>备用码打印</strong>——图片交给系统打印或分享面板，由你选择去向；我们不保留副本。</li>
   <li><strong>偏好设置</strong>——响铃风格、摇一摇力度、广告个性化等，保存在本机。</li>
 </ul>
-<p>卸载应用即删除以上全部数据。本应用不设账号体系，我方亦不保留数据副本，无需另行注销或申请删除。</p>
+<p>卸载应用即删除以上全部数据。我们不保留任何数据副本，无需另行注销或申请删除。</p>
 
-<h2>2. 广告</h2>
-<p>Wake Loop 通过 <strong>Google AdMob</strong> 展示少量广告。为了选择与衡量广告，Google 移动广告 SDK 可能读取：</p>
-<ul>
-  <li>设备的广告标识符（可重置）；</li>
-  <li>设备型号、系统版本与语言；</li>
-  <li>IP 地址与粗略网络信息；</li>
-  <li>通过 Google Play 获取的安装来源归因数据。</li>
-</ul>
+<h2>2. 广告与第三方 SDK</h2>
+<p>应用通过以下第三方 SDK 展示广告并衡量效果。它们只在你同意本政策后才启动。</p>
+<table>
+  <thead>
+    <tr><th>SDK</th><th>提供方</th><th>用途</th><th>可能获取的信息</th><th>官方政策</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>穿山甲 / GroMore</td>
+      <td>北京巨量引擎网络技术有限公司</td>
+      <td>广告投放、效果衡量与反作弊</td>
+      <td>设备标识符、粗略位置、应用列表、网络与设备信息</td>
+      <td><a href="https://www.csjplatform.com/privacy/partner" rel="noopener">隐私政策</a></td>
+    </tr>
+    <tr>
+      <td>优量汇（腾讯广告）</td>
+      <td>深圳市腾讯计算机系统有限公司</td>
+      <td>广告投放与效果衡量</td>
+      <td>设备标识符、粗略位置、应用列表、网络与设备信息</td>
+      <td><a href="https://privacy.qq.com/" rel="noopener">腾讯隐私政策</a></td>
+    </tr>
+    <tr>
+      <td>友盟（U-App、U-APM）</td>
+      <td>友盟同欣（北京）科技有限公司</td>
+      <td>使用统计，崩溃与卡顿诊断</td>
+      <td>设备标识符、应用版本与运行状态</td>
+      <td><a href="https://www.umeng.com/page/policy" rel="noopener">隐私政策</a></td>
+    </tr>
+  </tbody>
+</table>
 <p>
-  Google 按其自身隐私政策处理这些数据：
-  <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com/technologies/partner-sites</a>。
-</p>
-<p><strong>如何控制</strong></p>
-<ul>
-  <li>应用内：<em>我的 → 设置 → 个性化广告</em>。关闭后，下一次广告请求即为非个性化。</li>
-  <li>系统层：在 Android 设置 → Google → 广告中重置或删除广告 ID。</li>
-  <li>欧盟、英国与瑞士：首次启动会弹出认证同意弹窗（Google UMP），之后可随时在
-      <em>设置 → 广告隐私选项</em> 中修改或撤回。</li>
-</ul>
-<p>
-  响铃页与任务页永远不展示广告；广告每天只出少量原生卡片，且同一素材短时间内不会跨页重复。
-</p>
-
-<h2>3. 统计</h2>
-<p>
-  国际版为 <strong>Firebase 统计</strong>预留了接入位置，但当前版本未启用：包内没有 Google 服务配置文件，
-  因此不会有任何统计事件离开设备。此外 manifest 层已关闭采集，直到你在运行时同意。
-  未来若启用，我们会先更新本节与应用内的第三方 SDK 清单。
-</p>
-
-<h2>4. 处理的法律依据（GDPR / 英国 GDPR）</h2>
-<ul>
-  <li><strong>同意</strong>——用于广告标识符与个性化广告；你可在设置中随时撤回。</li>
-  <li><strong>正当利益</strong>——保证应用可用、防止广告滥用、衡量整体安装质量，并与你的权利相平衡。</li>
-  <li><strong>合同</strong>——不适用：本应用没有付费服务，也没有账号。</li>
-</ul>
-
-<h2>5. 加州及其他美国州隐私权</h2>
-<p>
-  我们不会为获取金钱而出售个人信息。将广告标识符提供给 Google 用于个性化广告，在 CPRA
-  及类似州法下可能被认定为「共享」或「跨场景行为广告」。你可以这样退出：
-</p>
-<ul>
-  <li>在设置中关闭<em>个性化广告</em>，下一次广告请求即生效；</li>
-  <li>在 Android 设置中重置或删除广告 ID；</li>
-  <li>发邮件至 <a href="mailto:support@fenghongtech.cn">support@fenghongtech.cn</a>，我们会告知具体适用于你的情况。</li>
-</ul>
-<p>
-  我们不会有意收集敏感个人信息，不会进行产生法律效果的画像，也不掌握任何未成年人个人信息被出售或共享的实际情形。
+  为实现广告投放、效果衡量与反作弊，上述 SDK 可能获取设备标识符、粗略位置、应用列表、网络与设备信息。
+  它们按各自的隐私政策处理这些信息；本应用不接收、也不保存上述 SDK 采集的数据。
 </p>
 
-<h2>6. 你的权利</h2>
-<p>依据所在地区，你可能拥有访问、更正、删除、限制或反对处理、以及数据可携的权利。由于数据都在本机、我们没有任何服务端记录，实际操作是：</p>
+<h2>3. 你的选择</h2>
 <ul>
-  <li><strong>访问 / 可携</strong>——应用知道的一切，都能在设备上的应用内看到。</li>
-  <li><strong>删除</strong>——卸载应用，或在 Android 设置中清除其存储。</li>
-  <li><strong>反对 / 撤回同意</strong>——设置 → 个性化广告，或 设置 → 广告隐私选项。</li>
-  <li><strong>投诉</strong>——可联系当地数据保护机构。发送至
-      <a href="mailto:support@fenghongtech.cn">support@fenghongtech.cn</a> 的请求，我们会在 30 天内答复。</li>
+  <li><strong>个性化广告</strong>——<em>我的 → 设置 → 个性化广告</em>。关闭后，下一次广告请求按非个性化方式发出；
+      部分 SDK 未提供该开关，此时仍可能使用非个性化数据。</li>
+  <li><strong>系统层</strong>——在 Android 设置中重置或删除广告标识符。</li>
+  <li><strong>删除数据</strong>——卸载应用即删除全部本机数据。</li>
 </ul>
 
-<h2>7. 跨境传输</h2>
-<p>
-  我们不自行传输数据。Google 可能在你所在国家/地区之外处理广告数据，其依据是标准合同条款及
-  其隐私政策中说明的保障措施。
-</p>
-
-<h2>8. 儿童个人信息</h2>
+<h2>4. 未成年人</h2>
 <p>
   本应用适用于所有年龄段用户，不设年龄限制。我们不会主动收集儿童的个人信息，
-  也不会将儿童个人信息用于广告画像或对外提供。若你认为儿童使用了本应用，
-  卸载应用即可；我方不保留任何需要删除的数据副本。
+  也不会将儿童个人信息用于广告画像或对外提供。若你认为儿童使用了本应用，卸载应用即可；
+  我们不保留任何需要删除的数据副本。
 </p>
 
-<h2>9. 安全</h2>
+<h2>5. 安全</h2>
 <p>
-  应用发起的所有网络请求（广告、远程广告频次策略）均使用 HTTPS；本地数据受 Android 应用沙箱保护。
-  我们不在任何服务器上保存你的数据副本，即使我方系统遭到入侵，也不会泄露你的闹钟、照片或起床记录。
+  应用发起的网络请求（广告、远程广告频次策略）均使用 HTTPS；本地数据受 Android 应用沙箱保护。
+  我们不在任何服务器上保存你的数据副本。
 </p>
 
-<h2>10. 政策变更</h2>
+<h2>6. 政策变更</h2>
 <p>
   若变更涉及收集范围，我们会在新版本发布前先更新本页与应用内的隐私说明，必要时重新征求你的同意。
   页面顶部的「最后更新」始终对应现行版本。
 </p>
 
-<h2>11. 关于我们与联系方式</h2>
+<h2>7. 联系我们</h2>
 <p>
-  Wake Loop 由北京烽鸿科技有限责任公司开发并运营。对本政策有任何疑问，可通过以下方式联系我们。
+  戏精闹钟由北京烽鸿科技有限责任公司开发并运营。对本政策有任何疑问，可通过以下方式联系我们。
 </p>
 <p>
   北京烽鸿科技有限责任公司<br>
