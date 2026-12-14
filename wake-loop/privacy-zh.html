@@ -36,7 +36,7 @@
 <body>
 <a class="lang" href="global/privacy-zh.html">国际版</a>
 <h1>隐私政策 · 戏精闹钟（Wake Loop）</h1>
-<p class="meta">最后更新：2026 年 12 月 10 日 · 适用于中国大陆版 Android 应用 <strong>戏精闹钟</strong>（包名 <code>com.bjfhkj.wakeup</code>）</p>
+<p class="meta">最后更新：2026 年 12 月 14 日 · 适用于中国大陆版 Android 应用 <strong>戏精闹钟</strong>（包名 <code>com.bjfhkj.wakeup</code>）</p>
 
 <div class="card">
   <strong>概述。</strong> 戏精闹钟是一款以本机处理为优先的闹钟应用：不设账号体系，无需注册，
@@ -68,35 +68,38 @@
       <td>穿山甲 / GroMore</td>
       <td>北京巨量引擎网络技术有限公司</td>
       <td>广告投放、效果衡量与反作弊</td>
-      <td>设备标识符、粗略位置、应用列表、网络与设备信息</td>
+      <td>OAID、Android ID、粗略位置、系统可见范围内的应用信息、网络与设备信息</td>
       <td><a href="https://www.csjplatform.com/privacy/partner" rel="noopener">隐私政策</a></td>
     </tr>
     <tr>
       <td>优量汇（腾讯广告）</td>
       <td>深圳市腾讯计算机系统有限公司</td>
       <td>广告投放与效果衡量</td>
-      <td>设备标识符、粗略位置、应用列表、网络与设备信息</td>
+      <td>OAID、Android ID、粗略位置、系统可见范围内的应用信息、网络与设备信息</td>
       <td><a href="https://privacy.qq.com/" rel="noopener">腾讯隐私政策</a></td>
     </tr>
     <tr>
       <td>友盟（U-App、U-APM）</td>
       <td>友盟同欣（北京）科技有限公司</td>
       <td>使用统计，崩溃与卡顿诊断</td>
-      <td>设备标识符、应用版本与运行状态</td>
+      <td>OAID、Android ID、广告标识符（AD_ID）、应用版本与运行状态</td>
       <td><a href="https://www.umeng.com/page/policy" rel="noopener">隐私政策</a></td>
     </tr>
   </tbody>
 </table>
 <p>
-  为实现广告投放、效果衡量与反作弊，上述 SDK 可能获取设备标识符、粗略位置、应用列表、网络与设备信息。
-  它们按各自的隐私政策处理这些信息；本应用不接收、也不保存上述 SDK 采集的数据。
+  为实现广告投放、效果衡量与反作弊，以及使用统计与崩溃诊断，上述 SDK 可能读取
+  <strong>OAID</strong>（匿名设备标识符）、<strong>Android ID</strong>（设备标识符）等设备标识符，
+  以及粗略位置、系统可见范围内的应用信息、网络与设备信息；友盟还可能读取广告标识符
+  （<strong>AD_ID</strong>，可重置）。这些信息仅用于前述目的，由各 SDK 按其隐私政策处理；
+  本应用自身不读取、不存储上述标识符。
 </p>
 
 <h2>3. 你的选择</h2>
 <ul>
   <li><strong>个性化广告</strong>——<em>我的 → 设置 → 个性化广告</em>。关闭后，下一次广告请求按非个性化方式发出；
       部分 SDK 未提供该开关，此时仍可能使用非个性化数据。</li>
-  <li><strong>系统层</strong>——在 Android 设置中重置或删除广告标识符。</li>
+  <li><strong>系统层</strong>——在 Android 或厂商系统设置中重置、关闭广告标识符（OAID / AD_ID，入口因厂商而异）。</li>
   <li><strong>删除数据</strong>——卸载应用即删除全部本机数据。</li>
 </ul>
 
